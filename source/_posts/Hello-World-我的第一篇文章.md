@@ -1,5 +1,5 @@
 ---
-title: Hello World 我的第一篇文章
+title: 我的第一篇文章
 date: 2025-09-24 20:00:00
 tags:
   - 生活
